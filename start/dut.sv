@@ -3,17 +3,16 @@ module dut(clk,
            rxd,
            rx_dv,
            txd,
-           tx_en,
+           tx_en
            );
 
   input        clk;
   input        rst_n;
   input  [7:0] rxd;
   input        rx_dv;
-  output       txd;
-  output       tx_en;
+  output logic [7:0] txd;
+  output logic      tx_en;
 
-  reg    [7:0] txd;
 
   always_ff @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin

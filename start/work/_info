@@ -1,0 +1,208 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/questasim64_2024.1/examples
+T_opt
+!s11d top_tb_sv_unit C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/work 1 my_if 1 C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/work 
+!s11d uvm_pkg C:/questasim64_2024.1/uvm-1.1d 1 my_if 1 C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/work 
+!s110 1764023040
+VH@1O<:]8^YV_:<Tc_[ViZ2
+04 6 4 work top_tb fast 0
+=1-40c2ba7df76d-6924daff-11c-8f28
+R1
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.1;79
+vdut
+2C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1764023028
+!i10b 1
+!s100 O7L_D4kELNF5]ML9OIS<11
+IH:mFG=CZfYHJIlO5NUHAI1
+S1
+Z5 dC:/Users/luanp/Desktop/ICP2/learning_code_uvm/start
+w1763938766
+8C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv
+FC:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv
+!i122 54
+L0 1 26
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2024.1;79
+r1
+!s85 0
+31
+Z8 !s108 1764023028.000000
+!s107 C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv|
+!i113 0
+Z9 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+Xmy_driver_sv_unit
+2C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/my_driver.sv
+Z10 !s115 my_if
+R3
+Z11 DXx6 mtiUvm 7 uvm_pkg 0 22 MiVhEBb9cnBN5^J=<XBKI2
+R4
+VXH@W;AW]Al]<Yf@cgF0bU0
+r1
+!s85 0
+!i10b 1
+!s100 jTF18nPGV]Q`YNn`>`nC23
+IXH@W;AW]Al]<Yf@cgF0bU0
+!i103 1
+S1
+R5
+Z12 w1764023021
+8C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/my_driver.sv
+FC:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/my_driver.sv
+Z13 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh
+Z14 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh
+Z15 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh
+Z16 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh
+Z17 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh
+Z18 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh
+Z19 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh
+Z20 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh
+Z21 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh
+Z22 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh
+Z23 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh
+Z24 FC:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh
+Z25 Fmy_if.sv
+!i122 55
+L0 2 0
+R7
+31
+R8
+!s107 my_if.sv|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/my_driver.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/my_driver.sv|
+!i113 0
+R9
+R2
+Ymy_if
+Z26 2C:\Users\luanp\Desktop\ICP2\learning_code_uvm\start\top_tb.sv
+R3
+R11
+Z27 DXx4 work 14 top_tb_sv_unit 0 22 <@D[F2jh4_]T?9hK`hCV;0
+Z28 !s110 1764023029
+R6
+r1
+!s85 0
+Z29 !s105 top_tb_sv_unit
+!i10b 1
+!s100 G50Jj0JjMCY]PJkTZKze_0
+IWj_SK30X4ljkE^_gOI7kD2
+R29
+S1
+R5
+Z30 w1764022345
+R25
+Z31 FC:\Users\luanp\Desktop\ICP2\learning_code_uvm\start\top_tb.sv
+!i122 56
+L0 1 0
+R7
+31
+Z32 !s108 1764023029.000000
+Z33 !s107 my_driver.sv|my_if.sv|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_deprecated_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_reg_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_callback_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_sequence_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/tlm1/uvm_tlm_imps.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_tlm_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_printer_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_object_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_phase_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_message_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/macros/uvm_version_defines.svh|C:/questasim64_2024.1/uvm-1.1d/../verilog_src/uvm-1.1d/src/uvm_macros.svh|C:\Users\luanp\Desktop\ICP2\learning_code_uvm\start\top_tb.sv|
+Z34 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:\Users\luanp\Desktop\ICP2\learning_code_uvm\start\top_tb.sv|
+!i113 0
+R9
+R2
+vtop_tb
+R26
+R3
+R11
+R27
+R28
+R6
+r1
+!s85 0
+!i10b 1
+!s100 MP24MR2b]A0S[3Z6hXNSe0
+IBlV9:cT>L13YbeKd:P4j;1
+R29
+S1
+R5
+R30
+Z35 8C:\Users\luanp\Desktop\ICP2\learning_code_uvm\start\top_tb.sv
+R31
+!i122 56
+L0 8 39
+R7
+31
+R32
+R33
+R34
+!i113 0
+R9
+R2
+Xtop_tb_sv_unit
+!i114 1
+R26
+R10
+R3
+R11
+R28
+V<@D[F2jh4_]T?9hK`hCV;0
+r1
+!s85 0
+!i10b 1
+!s100 hHN7NT:Xg7C7cI]:X@bJ>2
+I<@D[F2jh4_]T?9hK`hCV;0
+!i103 1
+S1
+R5
+R12
+R35
+R31
+R13
+R14
+R15
+R16
+R17
+R18
+R19
+R20
+R21
+R22
+R23
+R24
+R25
+Fmy_driver.sv
+!i122 56
+L0 5 0
+R7
+31
+R32
+R33
+R34
+!i113 0
+R9
+R2

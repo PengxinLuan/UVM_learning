@@ -1,0 +1,8 @@
+C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/luanp/Desktop/ICP2/learning_code_uvm/start/dut.sv
+QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+-- Compiling module dut
+
+Top level modules:
+	dut
+
+} {} {}}
